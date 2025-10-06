@@ -52,6 +52,9 @@
     	padding: 12px 0;
     }
 
+	/* show dropdown when parent is open on mobile */
+	.has-dropdown .dropdown {position: static; display: none; background: transparent; box-shadow: none; padding: 0;}
+	.has-dropdown.open .dropdown {display: block;}
 }
 
 @media only screen and (max-width: 750px) {
@@ -61,8 +64,15 @@
 	main {padding: 40px 0 20px;}
 	aside {padding: 0 0 50px;}
 	.box {width: 100%;}
+    .gallery-grid {grid-template-columns: repeat(2, 1fr);} 
+    .video-grid {grid-template-columns: 1fr;} 
+    .contact-grid {grid-template-columns: 1fr;} 
+    .footer-grid {grid-template-columns: 1fr; text-align: center;}
+    .puppy-grid {grid-template-columns: repeat(2, 1fr);} 
 }
 
 @media only screen and (max-width: 420px) {
 	.logo h1 a {font-size: 28px;}
+    .gallery-grid {grid-template-columns: 1fr;}
+    .puppy-grid {grid-template-columns: 1fr;}
 }
