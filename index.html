@@ -22,38 +22,50 @@
 			</div>
 			<nav class="nav-main">
 				<ul>
-					<li><a href="#">Item</a></li>
-					<li><a href="#">Item</a></li>
-					<li><a href="#">Item</a></li>
-					<li><a href="#">Item</a></li>
-					<li><a href="#">Item</a></li>
+					<li><a href="#top">Home</a></li>
+					<li class="has-dropdown">
+						<a href="#adoption">Adoption</a>
+						<ul class="dropdown">
+							<li><a href="#available-puppies">Available Puppies</a></li>
+							<li><a href="#adoption-process">Adoption Process</a></li>
+							<li><a href="#success-stories">Success Stories</a></li>
+						</ul>
+					</li>
+					<li><a href="#gallery">Gallery</a></li>
+					<li><a href="#videos">Videos</a></li>
+					<li><a href="#contact">Contact</a></li>
 				</ul>
 			</nav>
 		</div><!--.container-->
 	</header>
 
-	<div class="banner"></div>
+	<div id="top" class="banner"></div>
 
 	<div class="feature">
 		<div class="container">
-			<h2>Fusce ultrices fringilla metus</h2>
-			<h3>Donec leo, vivamus fermentum nibh in augue praesent a lacus at urna congue</h3>
-			<p>Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Vestibulum id ligula porta felis euismod semper. Nulla vitae elit libero, a pharetra augue.</p>
-			<a href="#"><button>Etiam posuere</button></a>
+			<h2>Adopt a Golden Retriever Puppy</h2>
+			<h3>Loving companions looking for forever homes</h3>
+			<p>Bring home endless joy. Our Golden Retriever puppies are health-checked, socialized, and ready to become part of your family.</p>
+			<a href="#available-puppies"><button>See Available Puppies</button></a>
 		</div><!--.container-->
 	</div>
 
-	<section class="content">
+	<section id="adoption" class="content">
 		<div class="container">
 			<main>
-				<h3>Content Title</h3>
-				<p>Cras mattis consectetur purus sit amet fermentum. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
-				<p>Cras mattis consectetur purus sit amet fermentum. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
-				<p>Cras mattis consectetur purus sit amet fermentum. Vivamus sagittis lacus vel augue laoreet rutrum faucibus dolor auctor. Vestibulum id ligula porta felis euismod semper. Curabitur blandit tempus porttitor. Maecenas faucibus mollis interdum. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
+				<h3>Why Adopt a Golden Retriever Puppy?</h3>
+				<p>Golden Retrievers are friendly, intelligent, and devoted — the perfect partner for active families and first-time dog parents alike. Adopting gives a puppy a loving forever home and gives you a best friend for life.</p>
+				<p>Our puppies are vet-checked, up to date on vaccinations, and raised with early socialization. We’ll guide you through each step — from choosing the right pup to bringing them home.</p>
+				<p>Get started below by viewing current availability, reading our adoption process, and enjoying heartwarming success stories from happy families.</p>
 			</main>
 
 			<aside>
-				<img src="images/tower.jpg">
+				<img src="images/puppies.jpg" alt="Golden retriever puppies">
+				<ul>
+					<li>Temperament: Gentle, eager-to-please, affectionate</li>
+					<li>Great for: Families, therapy, first-time owners</li>
+					<li>Energy: Loves walks, playtime, and swimming</li>
+				</ul>
 			</aside>
 		</div><!--.container-->
 	</section>
@@ -61,34 +73,156 @@
 	<section class="services">
 		<div class="container">
 			<div class="box">
-				<h3>Magna Cras Bibendum Mattis</h3>
-				<p>Etiam non felis. Donec ut ante. In id eros. Suspendisse lacus turpis, cursus egestas at sem. Mauris quam enim, molestie.</p>
-				<a href="#"><button>Read More</button></a>
+				<h3>Health & Care</h3>
+				<p>Our puppies receive thorough health checks, early socialization, and nutrition plans tailored for growth.</p>
+				<a href="#adoption-process"><button>Learn More</button></a>
 			</div>
 			<div class="box">
-				<h3>Magna Parturient Dapibus</h3>
-				<p>Etiam non felis. Donec ut ante. In id eros. Suspendisse lacus turpis, cursus egestas at sem. Mauris quam enim, molestie.</p>
-				<a href="#"><button>Read More</button></a>
+				<h3>Support</h3>
+				<p>We provide guidance on training, supplies, and settling in so your puppy thrives from day one.</p>
+				<a href="#videos"><button>Watch Tips</button></a>
 			</div>
 			<div class="box">
-				<h3>Pharetra Aenean Ullamcorper Euismod</h3>
-				<p>Etiam non felis. Donec ut ante. In id eros. Suspendisse lacus turpis, cursus egestas at sem. Mauris quam enim, molestie.</p>
-				<a href="#"><button>Read More</button></a>
+				<h3>Community</h3>
+				<p>Join a caring network of Golden lovers sharing stories, tips, and adorable puppy updates.</p>
+				<a href="#success-stories"><button>Read Stories</button></a>
+			</div>
+		</div><!--.container-->
+	</section>
+
+	<!-- Available Puppies -->
+	<section id="available-puppies" class="available">
+		<div class="container">
+			<h2>Available Puppies</h2>
+			<h3>Ready to meet their forever families</h3>
+			<div class="puppy-grid">
+				<article class="puppy-card">
+					<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?q=80&w=1200&auto=format&fit=crop" alt="Golden Retriever puppy Luna">
+					<h4>Luna</h4>
+					<p>Female • 10 weeks • Playful and cuddly</p>
+					<a href="#contact"><button>Apply to Adopt</button></a>
+				</article>
+				<article class="puppy-card">
+					<img src="https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?q=80&w=1200&auto=format&fit=crop" alt="Smiling Golden Retriever puppy">
+					<h4>Max</h4>
+					<p>Male • 11 weeks • Loves fetch and belly rubs</p>
+					<a href="#contact"><button>Apply to Adopt</button></a>
+				</article>
+				<article class="puppy-card">
+					<img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=1200&auto=format&fit=crop" alt="Golden Retriever puppy with ball">
+					<h4>Daisy</h4>
+					<p>Female • 9 weeks • Gentle and curious</p>
+					<a href="#contact"><button>Apply to Adopt</button></a>
+				</article>
+			</div>
+		</div><!--.container-->
+	</section>
+
+	<!-- Adoption Process -->
+	<section id="adoption-process" class="process">
+		<div class="container">
+			<h2>Adoption Process</h2>
+			<ol class="process-steps">
+				<li>Submit the application with your preferences and household details.</li>
+				<li>We’ll schedule a quick call and a meet-and-greet if local.</li>
+				<li>Finalize paperwork, pay the adoption fee, and prepare your home.</li>
+				<li>Pick-up day: bring your new best friend home!</li>
+			</ol>
+		</div><!--.container-->
+	</section>
+
+	<!-- Success Stories -->
+	<section id="success-stories" class="stories">
+		<div class="container">
+			<h2>Success Stories</h2>
+			<p>“Cooper settled in immediately and now joins us on hikes every weekend. We can’t imagine life without him.” — The Rivera Family</p>
+			<p>“Molly is sweet, smart, and endlessly goofy. Thank you for the perfect match!” — Priya & Dan</p>
+		</div><!--.container-->
+	</section>
+
+	<!-- Image Gallery -->
+	<section id="gallery" class="gallery">
+		<div class="container">
+			<h2>Puppy Gallery</h2>
+			<h3>Golden Retriever puppies being their adorable selves</h3>
+			<div class="gallery-grid">
+				<img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?q=80&w=1200&auto=format&fit=crop" alt="Golden Retriever puppy portrait">
+				<img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=1200&auto=format&fit=crop" alt="Golden Retriever puppy with ball">
+				<img src="https://images.unsplash.com/photo-1546527868-ccb7ee7dfa6a?q=80&w=1200&auto=format&fit=crop" alt="Smiling Golden Retriever puppy">
+			</div>
+		</div><!--.container-->
+	</section>
+
+	<!-- Videos Section -->
+	<section id="videos" class="videos">
+		<div class="container">
+			<h2>Videos</h2>
+			<h3>Adoption tips and first-week essentials</h3>
+			<div class="video-grid">
+				<div class="video-wrapper">
+					<iframe src="https://www.youtube.com/embed/He3IJJhFy-I" title="Golden Retriever puppy first-week essentials" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+				</div>
+				<div class="video-wrapper">
+					<iframe src="https://www.youtube.com/embed/He3IJJhFy-I" title="Golden Retriever puppy care and adoption tips" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+				</div>
+			</div>
+		</div><!--.container-->
+	</section>
+
+	<!-- Contact Section -->
+	<section id="contact" class="contact">
+		<div class="container">
+			<h2>Contact Us</h2>
+			<h3>We'd love to hear from you</h3>
+			<div class="contact-grid">
+				<form class="contact-form" action="#" method="post" onsubmit="return false;">
+					<label for="name">Name</label>
+					<input id="name" type="text" placeholder="Your name">
+					<label for="email">Email</label>
+					<input id="email" type="email" placeholder="name@example.com">
+					<label for="message">Message</label>
+					<textarea id="message" rows="5" placeholder="Say hello..."></textarea>
+					<button type="submit">Send Message</button>
+				</form>
+				<div class="contact-details">
+					<p><i class="fa fa-map-marker"></i> 123 Golden Lane, Puppyville</p>
+					<p><i class="fa fa-envelope"></i> hello@goldens.example</p>
+					<p><i class="fa fa-phone"></i> (123) 456-7890</p>
+					<p>Follow us for daily smiles:</p>
+					<ul class="contact-social">
+						<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+						<li><a href="#"><i class="fa fa-instagram"></i></a></li>
+						<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+					</ul>
+				</div>
 			</div>
 		</div><!--.container-->
 	</section>
 
 	<footer>
-		<div class="container">
-			<h2>Get in Touch</h2>
-			<h4>Phasellus nec erat sit amet nibh pellentesque congue</h4>
-			<ul>
-				<li><a href="#"><i class="fa fa-facebook"></i></a></li>
-				<li><a href="#"><i class="fa fa-twitter"></i></a></li>
-				<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-				<li><a href="#"><i class="fa fa-instagram"></i></a></li>
-			</ul>
-			<p class="copyright">Copyright info could appear here, if you really want it!</p>
+		<div class="container footer-grid">
+			<div class="footer-col">
+				<h4>About</h4>
+				<p>Celebrating the charm of Golden Retrievers with photos, videos, and helpful tips for happy, healthy pups.</p>
+			</div>
+			<div class="footer-col">
+				<h4>Quick Links</h4>
+				<ul class="footer-links">
+					<li><a href="#top">Home</a></li>
+					<li><a href="#gallery">Gallery</a></li>
+					<li><a href="#videos">Videos</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</div>
+			<div class="footer-col">
+				<h4>Follow</h4>
+				<ul class="footer-social">
+					<li><a href="#"><i class="fa fa-facebook"></i></a></li>
+					<li><a href="#"><i class="fa fa-twitter"></i></a></li>
+					<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
+					<li><a href="#"><i class="fa fa-instagram"></i></a></li>
+				</ul>
+			</div>
 		</div><!--.container-->
 	</footer>
 <script src="https://code.jquery.com/jquery-3.2.1.min.js"></script>
@@ -97,6 +231,15 @@
     $('.nav-toggle').click(function() {
         $('body').toggleClass("nav-open");
     });
+    // toggle dropdowns on small screens
+    $('.has-dropdown > a').on('click', function(e) {
+    	if (window.matchMedia('(max-width: 900px)').matches) {
+    		e.preventDefault();
+    		$(this).parent().toggleClass('open');
+    	}
+    });
+    // footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
 </script>
 
 </body>
